@@ -127,7 +127,7 @@ section{padding:72px 0}
 .prints figcaption{font-size:14px;color:#474747;margin-top:10px;line-height:1.35}
 @media(max-width:760px){.prints-row{justify-content:flex-start}}
 .culpa-sec{padding:40px 0 0}
-.hero .lead.dif{margin-top:12px;font-weight:600;color:var(--plum)}
+.hero .lead.dif{margin-top:14px;font-weight:600;color:var(--plum);background:none;border-left:3px solid #DD846F;padding-left:12px}
 .saida{padding:24px 0 64px}
 .saida .box{background:var(--plum);color:#fff;border-radius:28px;padding:44px 40px;text-align:center}
 .saida .kick{color:#F5D4C1}
@@ -196,6 +196,15 @@ footer b{color:var(--ink)}
  .sticky{display:block;position:fixed;left:12px;right:12px;bottom:12px;z-index:5;transform:translateY(140%);transition:transform .3s}
  .sticky.show{transform:none}
  .sticky .btn{box-shadow:0 10px 30px -8px rgba(60,30,45,.5)}
+}
+@media (max-width:600px){
+ .hero-grid{grid-template-columns:minmax(0,1fr);gap:26px}
+ .hero h1{font-size:clamp(34px,9.6vw,44px)}
+ .hero .lead{font-size:16.5px}
+ .mock{max-width:230px;margin:0 auto}
+ .hero-cta{margin-top:30px}
+ .sticky{left:16px;right:16px;bottom:10px}
+ .sticky .btn{padding:13px 20px;font-size:16px}
 }
 @media (max-width:520px){.trilha{grid-template-columns:minmax(0,1fr)}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
