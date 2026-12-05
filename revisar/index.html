@@ -127,8 +127,16 @@ section{padding:72px 0}
 .prints figcaption{font-size:14px;color:#474747;margin-top:10px;line-height:1.35}
 @media(max-width:760px){.prints-row{justify-content:flex-start}}
 .culpa-sec{padding:40px 0 0}
-.saida{padding-top:0}
-.saida .lead{max-width:760px;margin-top:14px}
+.saida{padding:24px 0 64px}
+.saida .box{background:var(--plum);color:#fff;border-radius:28px;padding:44px 40px;text-align:center}
+.saida .kick{color:#F5D4C1}
+.saida h2{color:#fff;max-width:760px;margin:10px auto 0}
+.saida .lead{color:#F3ECEF;max-width:720px;margin:16px auto 0}
+.saida .passos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin-top:28px}
+.saida .passos span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:9px 16px;font-size:15px;font-weight:600;color:#fff}
+.saida .passos i{font-style:normal;color:#F5D4C1;font-weight:700}
+.saida .passos span.fim{background:#F5D4C1;color:var(--plum);border-color:#F5D4C1}
+@media(max-width:760px){.saida .box{padding:32px 22px;border-radius:22px}.saida .passos i{display:none}.saida .passos span{font-size:14px}}
 .price .anc2{margin:4px 0 0;font-size:15px;color:var(--ink);font-weight:600}
 .culpa{margin:0 auto;max-width:720px;background:#fff;border-left:4px solid #DD846F;border-radius:14px;padding:22px 24px}
 .culpa .t{font-weight:700;font-size:19px;color:var(--ink);margin:0 0 8px}
@@ -292,9 +300,12 @@ window.CFG={META_PIXEL_ID:"507046828424523",GA4_ID:""};
 
 <section class="saida">
  <div class="wrap">
+  <div class="box">
   <p class="kick">Existe um caminho</p>
   <h2 style="margin-top:10px">Você não precisa provar isso no chute, nem sozinha.</h2>
   <p class="lead">Com o guia e a calculadora, você entende quando cabe a revisão, descobre quanto o seu filho custa hoje e qual seria a parte de cada um, e organiza as provas do que mudou. Assim, chega à advogada ou à Defensoria com tudo em mãos, pronta para agir.</p>
+  <div class="passos"><span>Entender quando cabe a revisão</span><i>→</i><span>Descobrir quanto ele custa hoje</span><i>→</i><span>Organizar as provas do que mudou</span><i>→</i><span class="fim">Chegar pronta à advogada ou à Defensoria</span></div>
+  </div>
  </div>
 </section>
 
