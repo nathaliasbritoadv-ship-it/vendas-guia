@@ -126,6 +126,15 @@ section{padding:72px 0}
 .prints img{width:100%;height:auto;display:block;border-radius:22px;border:6px solid #2a2328;box-shadow:0 18px 40px -18px rgba(70,40,55,.45);background:#1f1a1e;aspect-ratio:560/900;object-fit:cover;object-position:top}
 .prints figcaption{font-size:14px;color:#474747;margin-top:10px;line-height:1.35}
 @media(max-width:760px){.prints-row{justify-content:flex-start}}
+.culpa{margin:28px auto 0;max-width:720px;background:#fff;border-left:4px solid #DD846F;border-radius:14px;padding:22px 24px}
+.culpa .t{font-weight:700;font-size:19px;color:var(--ink);margin:0 0 8px}
+.culpa p{margin:0}
+.price ul.itens{max-width:540px}
+.price ul.itens li{display:grid;grid-template-columns:auto 1fr auto;gap:10px;align-items:start}
+.price ul.itens small{display:block;color:var(--muted);font-size:14px;margin-top:2px}
+.price ul.itens em{font-style:normal;color:var(--muted);font-size:14px;white-space:nowrap;padding-top:2px}
+.price .soma{margin:6px 0 0;color:var(--muted);font-size:15px}
+.price .hoje{margin:10px 0 0;font-weight:600;color:var(--ink)}
 .price{background:#fff;border-radius:28px;max-width:620px;margin:0 auto;padding:40px 34px;text-align:center}
 .price ul{list-style:none;padding:0;margin:22px auto 26px;display:flex;flex-direction:column;gap:10px;text-align:left;max-width:440px}
 .price li{display:flex;gap:10px}
@@ -244,7 +253,7 @@ window.CFG={META_PIXEL_ID:"507046828424523",GA4_ID:""};
     <h1 class="va" style="margin-top:12px">Pensão não é ajuda.<br><span>É dever dos dois.</span></h1>
     <p class="kick vb">Pensão não é ajuda. É dever dos dois.</p>
     <h1 class="vb" style="margin-top:12px">Descubra quanto o seu filho custa e <span>qual seria a parte justa do pai.</span></h1>
-    <p class="lead va">Se é você quem paga quase tudo, a conta está errada. Descubra quanto o seu filho custa de verdade, qual seria a parte justa de cada um e saiba exatamente o que pedir, no acordo ou na Justiça.</p>
+    <p class="lead va">Saiba exatamente quanto pedir para o seu filho, e por quê, sem medo de estar exagerando. Descubra quanto ele custa de verdade e qual seria a parte justa de cada um, com os números e as provas organizados para o acordo ou a Justiça.</p>
     <p class="lead vb">Se é você quem paga quase tudo, a conta está errada. Saiba exatamente o que pedir, no acordo ou na Justiça, com tudo organizado e comprovado.</p>
    </div>
    <div class="mock">
@@ -253,7 +262,7 @@ window.CFG={META_PIXEL_ID:"507046828424523",GA4_ID:""};
     <p class="cap">Guia "Pensão não é AJUDA. É DEVER."</p>
    </div>
   </div>
-  <div class="hero-cta"><a class="btn" href="https://pay.hotmart.com/V108079127R" data-cta>Quero começar hoje</a><p class="micro">R$ 97 no Pix ou em até 12x no cartão · 7 dias de garantia · acesso por 2 anos</p></div>
+  <div class="hero-cta"><a class="btn" href="https://pay.hotmart.com/V108079127R?off=ab70knru" data-cta>Quero saber quanto pedir</a><p class="micro">R$ 67 no Pix ou em até 12x no cartão · 7 dias de garantia · acesso por 2 anos</p></div>
  </div>
 </header>
 
@@ -268,6 +277,7 @@ window.CFG={META_PIXEL_ID:"507046828424523",GA4_ID:""};
    <div class="card"><svg class="star"><use href="#st"/></svg><p>Ele troca de carro, viaja e <b>diz que não pode pagar mais</b>.</p></div>
   </div>
   <p class="quote">Isso tem nome: sobrecarga financeira.</p>
+  <div class="culpa"><p class="t">Pedir pensão não é querer o dinheiro dele. É garantir o que já é do seu filho.</p><p>E tudo o que não é cobrado dele sobra para você pagar: sai do seu salário, do seu descanso e do seu tempo com o seu filho.</p></div>
  </div>
 </section>
 
@@ -291,8 +301,8 @@ window.CFG={META_PIXEL_ID:"507046828424523",GA4_ID:""};
      <div class="leg"><span id="mc-lpai">Ele: 0%</span><span id="mc-lmae">Você: 0%</span></div>
      <p class="falta" id="mc-falta"></p>
      <p class="obs">Conta simplificada e só educativa. O custo real costuma ser maior: moradia, contas da casa, imprevistos e o seu tempo de cuidado ficam de fora daqui, e entram no guia e na calculadora completa.</p>
-     <a class="btn" href="https://pay.hotmart.com/V108079127R" data-cta>Quero fazer a conta completa</a>
-     <p class="micro">R$ 97 no Pix ou em até 12x no cartão · 7 dias de garantia</p>
+     <a class="btn" href="https://pay.hotmart.com/V108079127R?off=ab70knru" data-cta>Quero fazer a conta completa</a>
+     <p class="micro">R$ 67 no Pix ou em até 12x no cartão · 7 dias de garantia</p>
     </div>
    </div>
   </div>
@@ -410,20 +420,21 @@ window.CFG={META_PIXEL_ID:"507046828424523",GA4_ID:""};
  <div class="wrap">
   <div class="price">
    <span class="kick">Pensão não é AJUDA. É DEVER.</span>
-   <h2 style="margin-top:8px">Em uma tarde, você entende, se organiza, descobre o valor e fica pronta para agir.</h2>
-   <p style="margin:10px 0 4px">O <strong>guia</strong> explica o direito do seu filho. A <strong>calculadora</strong> faz as contas. Juntos, levam você do &ldquo;não sei quanto pedir&rdquo; a um pedido com números e provas.</p>
-   <ul>
-    <li><svg class="star"><use href="#st"/></svg><span><strong>Entender:</strong> o guia, com os 4 passos e 8 atividades práticas</span></li>
-    <li><svg class="star"><use href="#st"/></svg><span><strong>Organizar e descobrir:</strong> a calculadora que faz as contas por você</span></li>
-    <li><svg class="star"><use href="#st"/></svg><span><strong>Agir:</strong> um resumo com o mapa do seu caso, em PDF</span></li>
-    <li><svg class="star"><use href="#st"/></svg>O acompanhamento mês a mês dos pagamentos da pensão</li>
-    <li><svg class="star"><use href="#st"/></svg><span><strong>Bônus:</strong> a planilha com a mesma lógica da calculadora, para usar no Excel</span></li>
-    <li><svg class="star"><use href="#st"/></svg>Acesso por 2 anos, no celular e no computador</li>
+   <h2 style="margin-top:8px">Saiba quanto pedir, prove sem precisar se justificar e acompanhe o que ele paga.</h2>
+   <p style="margin:10px 0 4px">Em uma tarde, você sai do &ldquo;não sei quanto pedir&rdquo; para um pedido com números e provas. Veja o que você recebe:</p>
+   <ul class="itens">
+    <li><svg class="star"><use href="#st"/></svg><span><strong>Saber quanto o seu filho custa de verdade, item por item</strong><small>A calculadora &ldquo;Quanto custa o meu filho&rdquo;, que faz as contas por você</small></span><em>R$ 97</em></li>
+    <li><svg class="star"><use href="#st"/></svg><span><strong>Pedir sem culpa e com argumento</strong><small>O guia prático, com 4 passos e 8 atividades, sem juridiquês</small></span><em>R$ 47</em></li>
+    <li><svg class="star"><use href="#st"/></svg><span><strong>Provar sem precisar se justificar</strong><small>A pasta de provas e o resumo do seu caso em PDF</small></span><em>R$ 37</em></li>
+    <li><svg class="star"><use href="#st"/></svg><span><strong>Nunca mais perder a conta do atraso</strong><small>O acompanhamento mês a mês dos pagamentos da pensão</small></span><em>R$ 27</em></li>
+    <li><svg class="star"><use href="#st"/></svg><span><strong>Bônus: a planilha para usar no Excel</strong><small>A mesma lógica da calculadora, liberada após 7 dias</small></span><em>R$ 27</em></li>
    </ul>
-   <div class="val"><small>R$</small>97</div>
+   <p class="soma">Valor de referência de tudo: <s>R$ 235</s></p>
+   <p class="hoje">Tudo isso, com acesso por 2 anos, por</p>
+   <div class="val"><small>R$</small>67</div>
    <p class="anc" id="anc">Se faltam R$ 300 por mês na pensão, são R$ 3.600 por ano saindo do seu bolso.</p>
    <p class="micro">no Pix, ou em até 12x no cartão</p>
-   <a class="btn" href="https://pay.hotmart.com/V108079127R" data-cta>Quero começar hoje</a>
+   <a class="btn" href="https://pay.hotmart.com/V108079127R?off=ab70knru" data-cta>Quero saber quanto pedir</a>
    <div class="garantia"><div class="selo">7<br>dias</div><span>Não fez sentido para você? Peça o reembolso em até 7 dias pela Hotmart.</span></div>
   </div>
  </div>
@@ -446,7 +457,7 @@ window.CFG={META_PIXEL_ID:"507046828424523",GA4_ID:""};
  <div class="wrap">
   <h2>Pensão justa não é favor. É direito do seu filho.</h2>
   <p class="lead">Comece hoje. Em uma tarde, você sai da sobrecarga financeira para uma conta que você consegue explicar.</p>
-  <a class="btn" href="https://pay.hotmart.com/V108079127R" data-cta>Quero começar hoje</a>
+  <a class="btn" href="https://pay.hotmart.com/V108079127R?off=ab70knru" data-cta>Quero começar hoje</a>
   <p class="micro">R$ 97 no Pix ou em até 12x no cartão · 7 dias de garantia · acesso por 2 anos</p>
  </div>
 </section>
@@ -460,7 +471,7 @@ window.CFG={META_PIXEL_ID:"507046828424523",GA4_ID:""};
  </div>
 </footer>
 
-<div class="sticky" id="sticky"><a class="btn" href="https://pay.hotmart.com/V108079127R" data-cta>Quero começar · R$ 97</a></div>
+<div class="sticky" id="sticky"><a class="btn" href="https://pay.hotmart.com/V108079127R?off=ab70knru" data-cta>Quero saber quanto pedir · R$ 67</a></div>
 
 <script>
 (function(){
@@ -486,12 +497,12 @@ window.CFG={META_PIXEL_ID:"507046828424523",GA4_ID:""};
  window.track=track;
  if(C.META_PIXEL_ID){!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init',C.META_PIXEL_ID);fbq('track','PageView');}
  if(C.GA4_ID){var g=document.createElement('script');g.async=true;g.src='https://www.googletagmanager.com/gtag/js?id='+C.GA4_ID;document.head.appendChild(g);window.dataLayer=window.dataLayer||[];window.gtag=function(){dataLayer.push(arguments)};gtag('js',new Date());gtag('config',C.GA4_ID);}
- track('ViewContent',{content_name:'Pensao nao e AJUDA',value:97,currency:'BRL'});
+ track('ViewContent',{content_name:'Pensao nao e AJUDA',value:67,currency:'BRL'});
  /* repassa UTMs e a variante para o checkout da Hotmart */
  var q=new URLSearchParams(location.search),keep=new URLSearchParams();
  q.forEach(function(v,k){if(/^utm_|^src$|^sck$|^fbclid$|^gclid$/.test(k))keep.set(k,v);});
  if(!keep.get('sck'))keep.set('sck',[q.get('utm_source')||'direto',q.get('utm_campaign')||'',('v'+window.LP_V)].join('|'));
- [].forEach.call(document.querySelectorAll('[data-cta]'),function(a){try{var u=new URL(a.href);keep.forEach(function(v,k){u.searchParams.set(k,v)});a.href=u.toString();}catch(e){}a.addEventListener('click',function(){track('InitiateCheckout',{value:97,currency:'BRL'});});});
+ [].forEach.call(document.querySelectorAll('[data-cta]'),function(a){try{var u=new URL(a.href);keep.forEach(function(v,k){u.searchParams.set(k,v)});a.href=u.toString();}catch(e){}a.addEventListener('click',function(){track('InitiateCheckout',{value:67,currency:'BRL'});});});
 })();
 (function(){
  var book=document.getElementById('book'),pgs=[].slice.call(book.querySelectorAll('.pg')),dots=document.getElementById('dots'),n=pgs.length,cur=0,busy=false,timer;
