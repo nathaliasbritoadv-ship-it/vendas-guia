@@ -132,11 +132,12 @@ section{padding:72px 0}
 .saida .kick{color:#F5D4C1}
 .saida h2{color:#fff;max-width:760px;margin:10px auto 0}
 .saida .lead{color:#F3ECEF;max-width:720px;margin:16px auto 0}
-.saida .passos{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin-top:28px}
-.saida .passos span{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);border-radius:999px;padding:9px 16px;font-size:15px;font-weight:600;color:#fff}
-.saida .passos i{font-style:normal;color:#F5D4C1;font-weight:700}
+.saida .passos{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:30px;text-align:left}
+.saida .passos span{display:block;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:14px 16px;font-size:15px;font-weight:600;color:#fff;line-height:1.35}
+.saida .passos b{display:block;color:#F5D4C1;font-size:13px;letter-spacing:.08em;margin-bottom:4px}
 .saida .passos span.fim{background:#F5D4C1;color:var(--plum);border-color:#F5D4C1}
-@media(max-width:760px){.saida .box{padding:32px 22px;border-radius:22px}.saida .passos i{display:none}.saida .passos span{font-size:14px}}
+.saida .passos span.fim b{color:var(--plum)}
+@media(max-width:760px){.saida .box{padding:32px 22px;border-radius:22px}.saida .passos{grid-template-columns:1fr 1fr}.saida .passos span{font-size:14px}}
 .price .anc2{margin:4px 0 0;font-size:15px;color:var(--ink);font-weight:600}
 .culpa{margin:0 auto;max-width:720px;background:#fff;border-left:4px solid #DD846F;border-radius:14px;padding:22px 24px}
 .culpa .t{font-weight:700;font-size:19px;color:var(--ink);margin:0 0 8px}
@@ -304,7 +305,7 @@ window.CFG={META_PIXEL_ID:"507046828424523",GA4_ID:""};
   <p class="kick">Existe um caminho</p>
   <h2 style="margin-top:10px">Você não precisa resolver isso no chute, nem sozinha.</h2>
   <p class="lead">Com o guia e a calculadora, você entende o direito do seu filho, descobre quanto ele custa de verdade e qual seria a parte de cada um, e organiza as provas. Assim, chega à advogada ou à Defensoria com tudo em mãos, pronta para agir.</p>
-  <div class="passos"><span>Entender o direito do seu filho</span><i>→</i><span>Descobrir quanto ele custa</span><i>→</i><span>Organizar as provas</span><i>→</i><span class="fim">Chegar pronta à advogada ou à Defensoria</span></div>
+  <div class="passos"><span><b>1</b>Entender o direito do seu filho</span><span><b>2</b>Descobrir quanto ele custa</span><span><b>3</b>Organizar as provas</span><span class="fim"><b>4</b>Chegar pronta à advogada ou à Defensoria</span></div>
   </div>
  </div>
 </section>
